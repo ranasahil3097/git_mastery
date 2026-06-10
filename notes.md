@@ -1,2 +1,1 @@
-My Git practice notes
-Learning Git basics
+My DevOps Mastery Journey
